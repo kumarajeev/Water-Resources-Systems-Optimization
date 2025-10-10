@@ -1,5 +1,8 @@
 # Water-Resources-Systems-Optimization
 
+
+---
+
 # 🌊 Optimization of Water Resource Systems in the Teesta River Basin
 
 ### CE718 Course Project | Department of Civil Engineering, IIT Kanpur
@@ -20,7 +23,7 @@ The study combines **hydrology**, **systems engineering**, and **optimization mo
 
 ## ⚙️ Technical Scope
 
-### **Key Components**
+### Key Components
 
 * **Hydrological Data Integration:** Monthly inflow and demand data (2005–2015) sourced from India-WRIS, FAO, and NHPC databases.
 * **System Representation:** Two major reservoirs (Teesta III and V), two irrigation command areas, and Bangladesh downstream obligations.
@@ -31,23 +34,28 @@ The study combines **hydrology**, **systems engineering**, and **optimization mo
 
 ## 🧮 Model Formulation
 
-### **Objective Function**
+### Objective Function
 
 Maximize total benefit:
-[
-Z = \sum_t (B_{hydro}·HYD_iR(t) + B_{irrigation}·IR_iR(t) + B_{human}·HR(t))
-]
 
-### **Subject to:**
+**Z = Σ [ B(hydro) × HYDᵢR(t) + B(irrigation) × IRᵢR(t) + B(human) × HR(t) ]**
 
-1. **Mass Balance:**
-   ( S_i(t+1) = S_i(t) + Q(t) - HYD_iR(t) )
-2. **Storage Limits:**
-   ( S_i(t) ≤ \text{Reservoir Capacity} )
-3. **Demand Satisfaction:**
-   ( HR(t) = HD(t), \quad IR_iR(t) ≤ IR_iD(t) )
-4. **Treaty Constraint:**
-   ( BNDR(t) ≥ 0.36·Q(t) )
+---
+
+### Subject to
+
+**1. Mass Balance:**
+Sᵢ(t + 1) = Sᵢ(t) + Q(t) − HYDᵢR(t)
+
+**2. Storage Limits:**
+Sᵢ(t) ≤ Reservoir Capacity
+
+**3. Demand Satisfaction:**
+HR(t) = HD(t)
+IRᵢR(t) ≤ IRᵢD(t)
+
+**4. Treaty Constraint:**
+BNDR(t) ≥ 0.36 × Q(t)
 
 ---
 
@@ -79,3 +87,4 @@ Z = \sum_t (B_{hydro}·HYD_iR(t) + B_{irrigation}·IR_iR(t) + B_{human}·HR(t))
 * **Adaptive Management:** Integrating **real-time inflow data** and **climate projections** can improve system resilience.
 * **Model Utility:** Framework can assist in **operation planning**, **policy formulation**, and **inter-state water sharing decisions**.
 
+---
